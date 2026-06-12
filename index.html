@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chat Box Local</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="chat-shell" aria-label="Chat box local">
+      <section class="chat-panel">
+        <header class="chat-header">
+          <div>
+            <p class="eyebrow">Local chat</p>
+            <h1>Chat Box</h1>
+          </div>
+          <button class="icon-button" id="clearChat" type="button" title="Xoa lich su" aria-label="Xoa lich su">
+            <span aria-hidden="true">&#8635;</span>
+          </button>
+        </header>
+
+        <div class="messages" id="messages" aria-live="polite"></div>
+
+        <form class="composer" id="chatForm">
+          <label class="sr-only" for="messageInput">Nhap tin nhan</label>
+          <textarea
+            id="messageInput"
+            name="message"
+            rows="1"
+            placeholder="Nhap tin nhan..."
+            autocomplete="off"
+          ></textarea>
+          <button type="submit" aria-label="Gui tin nhan">Gui</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
